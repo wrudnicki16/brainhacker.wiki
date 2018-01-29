@@ -1,15 +1,6 @@
 # Schema
 
 ## `users`
- ```
- id:integer
- username:string
- email:string
- img_url:string
- session_token:string
- password_digest:string
-
- ```
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -21,23 +12,16 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+| column name          | data type | details                        |
-+|:---------------------|:---------:|:-------------------------------|
-+| `id`                 | integer   | not null, primary key          |
-+| `title`              | string    | not null                       |
-+| `user_id`            | integer   | not null, indexed, foreign key |
-+| `created_at`         | datetime  | not null                       |
-+| `updated_at`         | datetime  | not null                       |
-
-
 ## `decks`
- ```
- id:integer
- title:string
- user_id:integer
- ```
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
-
+ ## `cards`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -47,11 +31,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
- ## `cards`
- ```
- id:integer
- deck_id:integer
- ```
+## `confs`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -61,23 +41,10 @@
 | `updated_at`         | datetime  | not null                       |
 
 
- ## `confs`
- ```
- id:integer
- user_id:integer
- card_id:integer
- ```
+ ## `tags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `deck_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-
-
- ## `tags`
- ```
- id:integer
- tag_name:string
- deck_id:integer
- ```
