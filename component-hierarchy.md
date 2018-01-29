@@ -9,7 +9,9 @@
   * Components
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
-    * 
+    * `NavButtonsContainer` + `NavButtons`
+      * state needed??
+      
 ## Deck
 * DeckIndexContainer + DeckIndex
   * Route: `/#/dashboard`
@@ -35,7 +37,7 @@
         * `CardsRow`
 
 * `DeckFormContainer` + `DeckForm`
-  * Route: `/#/decks/new
+  * Route: `/#/decks/new`
   * State: `errors.deckForm`
 
 ## Study
