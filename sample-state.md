@@ -34,7 +34,8 @@ Issues:
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    login: ["Incorrect username/password combination"],
+    deckForm: ["Deck title cannot be blank"]
   },
   session: {
     id: 22,
