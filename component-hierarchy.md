@@ -20,6 +20,19 @@
 * `DeckShowContainer` + `DeckShow`
   * Route: `/#/decks/:deckId`
   * State: `decks[:id]`, `users[:id]`, `ui`
+  * Components:
+    * `DeckHeader`
+      * `DeckSubject`
+        * (Do buttons need state?)
+      * `DeckProgress`
+      * `DeckTags`
+        * State: (new tags being made ??? probably need a tag item or something here) 
+        * Components:
+          * DeckTagItem (?)
+    * `DeckCards`
+      * `CardsHeader`
+      * `CardsTable`
+        * `CardsRow`
 
 * `DeckFormContainer` + `DeckForm`
   * Route: `/#/decks/new
@@ -30,7 +43,8 @@
   * Route: `/#/study/:deckId`
   * State: `decks[:id]`, `users[:id]`, `ui`
 * `StudyButtonsContainer` + `StudyButtons`
-  * State: 
+  * State:
+......
 
 
 
