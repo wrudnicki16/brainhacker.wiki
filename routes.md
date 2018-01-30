@@ -14,14 +14,13 @@
 * `DELETE /api/decks/:id` - remove a deck
 * `PATCH /api/decks/:id` - edit a deck **** (To be implemented after card animation) ****
 ### `cards`
-* `GET /api/cards` - returns relevant cards (filtered by data/params)
+* `GET /api/decks/:deckId/cards` - returns relevant cards (filtered by data/params)
 * `GET /api/cards/:id` - returns a card
 * `POST /api/cards` - creates a card
 * `PATCH /api/cards/:id` - edit a card
 * `DELETE /api/cards/:id` - remove a card 
 ### `conf`
-* `POST /api/:cardId/conf` - rate confidence of a card
-* `PATCH /api/:cardId/conf` - change confidence of a card (DON'T NEED THIS RIGHT?)
+* `POST /api/cards/:cardId/conf` - rate confidence of a card (keeps history with more posts)
 ## Frontend Routes
 * `/login`
 * `/signup`
