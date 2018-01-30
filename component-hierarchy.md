@@ -13,7 +13,7 @@
       
 ## Deck
 * DeckIndexSidebarContainer + DeckIndexSidebar
-  * Route: `/#/dashboard`
+  * Route: `/#/dashboard` (might not need this here)
   * State: `decks`
   * Components:
     * `DeckIndexItem`
