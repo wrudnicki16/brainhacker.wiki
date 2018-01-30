@@ -9,50 +9,45 @@
   * Components
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
-    * `NavButtonsContainer` + `NavButtons`
-      * state needed??
+    * `NavButtonsContainer` + `NavButtons` (static)
       
 ## Deck
-* DeckIndexContainer + DeckIndex
+* DeckIndexSidebarContainer + DeckIndexSidebar
   * Route: `/#/dashboard`
-  * State: decks
+  * State: `decks`
   * Components:
     * `DeckIndexItem`
       * State: `decks[:id]`, `users[:id]`, `ui`
 * `DeckShowContainer` + `DeckShow`
   * Route: `/#/decks/:deckId`
-  * State: `decks[:id]`, `users[:id]`, `ui`
+  * State: `decks[:id]`, `users[:id]`, `ui` (ui for modals and communication between different sections on the screen)
   * Components:
     * `DeckHeader`
-      * `DeckSubject`
-        * (Do buttons need state?)
-      * `DeckProgress`
-      * `DeckTags`
-        * State: (new tags being made ??? probably need a tag item or something here) 
-        * Components:
-          * DeckTagItem (?)
-    * `DeckCards`
+      * `DeckSubject` (static button)
+      * `DeckProgress` (inherits progress props from deck)
+    * `Cards`
       * `CardsHeader`
+        * State: decks[:id] (changing deck, so needs this)
       * `CardsTable`
         * `CardsRow`
 
 * `DeckFormContainer` + `DeckForm`
   * Route: `/#/decks/new`
-  * State: `errors.deckForm`
+  * State: `errors.deckForm`, `decks`
 
 ## Study
-* `StudyShowContainer` + StudyShow`
+* `StudyShowContainer` + `StudyShow`
   * Route: `/#/study/:deckId`
-  * State: `decks[:id]`, `users[:id]`, `ui`
-* `StudyButtonsContainer` + `StudyButtons`
-  * State:
-......
-
-
+  * State: `decks[:id]`, `users[:id]`, `cards[:id], `ui` (do we need ui here?)
+  * Components:
+    * `StudySidebarContainer` + `StudySideBar
+    * `StudyCardContainer` + `StudyCard`
+    * `StudyButtonsContainer` + `StudyButtons`
+      * State: `decks[:id]`, `cards[:id]`, `ui` (might not need ui if the study show container wraps everything?) 
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
-  * Route: `/#/login` and `/#/signup
+  * Route: `/#/login` and `/#/signup`
   * State: `errors.login`
 
 ## DeckSearch
@@ -60,5 +55,16 @@
   * Route `/#/`
   * State `ui`
   * Components:
-    * DeckSearchIndexItem
+    * `DeckSearchIndexItem`
     * State: none (will be made with separate ajax)
+
+## Bonus
+* `TagIndex`
+  * State: `tags`
+    * Components:
+      * TagIndexItem
+        * State: `decks[:id]`, `ui` (for search right?)
+
+* `DeckEditFormContainer` + `DeckEditForm`
+  * Route: `/#/decks/:deckId/edit`
+  * State: `errors.deckEditForm`, `decks[:id]` (title must still exist, so keeping errors for now)
