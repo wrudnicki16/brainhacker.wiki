@@ -13,7 +13,7 @@
       
 ## Deck
 * DeckIndexSidebarContainer + DeckIndexSidebar
-  * Route: `/#/dashboard` (might not need this here)
+  * Route: `/#/dashboard` (might not need this here, do some <Route /> things)
   * State: `decks`
   * Components:
     * `DeckIndexItem`
@@ -38,7 +38,7 @@
 ## Study
 * `StudyShowContainer` + `StudyShow`
   * Route: `/#/study/:deckId`
-  * State: `decks[:id]`, `users[:id]`, `cards[:id]`, `ui` (do we need ui here?)
+  * State: `decks[:id]`, `users[:id]`, `cards[:id]`
   * Components:
     * `StudySidebarContainer` + `StudySideBar
     * `StudyCardContainer` + `StudyCard`
