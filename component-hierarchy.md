@@ -27,7 +27,7 @@
       * `DeckProgress` (inherits progress props from deck)
     * `Cards`
       * `CardsHeader`
-        * State: decks[:id] (changing deck, so needs this)
+        * State: `decks[:id]` (changing deck, so needs this)
       * `CardsTable`
         * `CardsRow`
 
@@ -38,7 +38,7 @@
 ## Study
 * `StudyShowContainer` + `StudyShow`
   * Route: `/#/study/:deckId`
-  * State: `decks[:id]`, `users[:id]`, `cards[:id], `ui` (do we need ui here?)
+  * State: `decks[:id]`, `users[:id]`, `cards[:id]`, `ui` (do we need ui here?)
   * Components:
     * `StudySidebarContainer` + `StudySideBar
     * `StudyCardContainer` + `StudyCard`
@@ -62,7 +62,7 @@
 * `TagIndex`
   * State: `tags`
     * Components:
-      * TagIndexItem
+      * `TagIndexItem`
         * State: `decks[:id]`, `ui` (for search right?)
 
 * `DeckEditFormContainer` + `DeckEditForm`
