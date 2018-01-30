@@ -52,7 +52,7 @@
 
 ## DeckSearch
 * `DeckSearchIndexContainer` + `DeckSearchIndex`
-  * Route `/#/`
+  * Route `/#/search`
   * State `ui`
   * Components:
     * `DeckSearchIndexItem`
