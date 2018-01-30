@@ -2,9 +2,9 @@ Brainhacker, a Brainscape clone, is an application for studying flashcards from 
 
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. New account creation, login, and guest/demo login (2 days)
-### 3. Decks (2 days)
+### 3. Decks (1 day)
 * Users can create and delete decks
-### 4. Cards (2 day)
+### 4. Cards (2 days)
 * Users can create and delete cards within a deck.
 ### 5. Study Decks (2 days)
 * Users can study decks, choosing their confidence level for each card, the count of that confidence # is displayed for that deck
