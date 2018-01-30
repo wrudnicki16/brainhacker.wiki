@@ -1,15 +1,11 @@
 Issues: 
-1. Do I need to include every foreign key in the state of every entity? Which can I leave out and not have to worry about?
-2. Similarly, do I need a conf entity in my state shape that just holds a bunch of foreign keys for each? Why is that helpful?
+1. No foreign key for decks, have selectors instead - Object.values(cards).filter(where deck_id = 1)
 ```
 {
   entities: {
     decks: {
       1: {
         id: 1,
-        card_ids {
-          [1, 2, 5]
-        }
         creator_id: 3
       }
     }
