@@ -26,8 +26,8 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `deck_id`            | integer   | not null, indexed, foreign key |
-| `front`              | textarea  | not null                       |
-| `back`               | textarea  | not null                       |
+| `front`              | text      | not null                       |
+| `back`               | text      | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
