@@ -37,7 +37,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `card_id`            | integer   | not null, indexed, foreign key |
-| `deck_id`            | integer   | not null, indexed, foreign key |
+| `rating`             | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
