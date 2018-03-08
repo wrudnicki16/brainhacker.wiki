@@ -38,9 +38,9 @@
 ## Study
 * `StudyShowContainer` + `StudyShow`
   * Route: `/#/study/:deckId`
-  * State: `decks[:id]`, `users[:id]`, `cards[:id]`
+  * State: `decks[:id]`, `cards[:id]`
   * Components:
-    * `StudySidebarContainer` + `StudySideBar
+    * `StudySidebarContainer` + `StudySideBar`
     * `StudyCardContainer` + `StudyCard`
     * `StudyButtonsContainer` + `StudyButtons`
       * State: `decks[:id]`, `cards[:id]`, `ui` (might not need ui if the study show container wraps everything?) 
