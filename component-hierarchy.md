@@ -42,7 +42,6 @@
   * Components:
     * `StudySidebarContainer` + `StudySideBar`
     * `StudyCardContainer` + `StudyCard`
-    * `StudyButtonsContainer` + `StudyButtons`
       * State: `decks[:id]`, `cards[:id]`, `ui` (might not need ui if the study show container wraps everything?) 
 
 ## Session
