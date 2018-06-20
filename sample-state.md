@@ -38,8 +38,7 @@ Issues:
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    deckForm: ["Deck title cannot be blank"],
-    deckEditForm: ["Deck title cannot be blank"]
+    photoForm: ["Photo title cannot be blank"],
   },
   session: {
     id: 22,
